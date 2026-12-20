@@ -1,0 +1,7 @@
+# Saved scans and test artifacts (contain Amazon catalog data, not source)
+test/last-scan.json
+test/*.png
+*.log
+
+# OS / editor
+.DS_Store

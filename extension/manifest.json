@@ -1,0 +1,17 @@
+{
+	"manifest_version": 3,
+	"name": "Prime Video Star Filter",
+	"version": "2.0.0",
+	"description": "Lists every Prime Video movie and TV season included with Prime or free with ads that meets your Amazon customer-rating threshold.",
+	"permissions": ["storage", "unlimitedStorage"],
+	"host_permissions": ["https://www.primevideo.com/*"],
+	"background": { "service_worker": "background.js" },
+	"action": { "default_title": "Prime Video Star Filter" },
+	"content_scripts": [
+		{
+			"matches": ["https://www.primevideo.com/*"],
+			"js": ["catalog.js", "panel.js"],
+			"run_at": "document_idle"
+		}
+	]
+}
